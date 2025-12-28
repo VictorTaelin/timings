@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LoL Timing Helper</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ambient"></div>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">League of Legends</p>
+          <h1>Timing Helper</h1>
+        </div>
+        <div class="clock">
+          <p class="label">Local time</p>
+          <p id="localTime" class="clock-time">--:--:--</p>
+        </div>
+      </header>
+
+      <section class="panel hero">
+        <div class="match">
+          <div class="label">Match time</div>
+          <div id="matchTime" class="time">00:00</div>
+          <div id="status" class="status">stopped</div>
+          <div class="controls">
+            <button id="startBtn" class="primary">Start</button>
+            <button id="stopBtn">Stop</button>
+            <button id="resetBtn">Reset</button>
+          </div>
+          <div class="adjustments">
+            <button id="back10Btn">-10s</button>
+            <button id="back1Btn">-1s</button>
+            <button id="forward1Btn">+1s</button>
+            <button id="forward10Btn">+10s</button>
+          </div>
+        </div>
+        <div class="ideal">
+          <div class="stat">
+            <p class="label">Ideal CS</p>
+            <p id="idealCs" class="stat-value">0</p>
+          </div>
+          <div class="stat">
+            <p class="label">Ideal level</p>
+            <p id="idealLevel" class="stat-value">1</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <h2>Alarm toggles</h2>
+          <p>Disable anything you don't want called out.</p>
+        </div>
+        <div id="alarmToggles" class="toggle-grid"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

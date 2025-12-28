@@ -1,0 +1,9 @@
+{
+  "name": "lol-timing-helper",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "server": "bun run server.ts",
+    "dev": "bun --hot server.ts"
+  }
+}
